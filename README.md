@@ -18,9 +18,9 @@ Compartilhar informações educativas sobre as ISTs, suas formas de prevenção 
 
 ## Integrantes
 
-- Kauan Teyllor Ferreira da Silva — Página inicial.
+- Kauan Teyllor — Página inicial.
 - Filipe e Ramis — Página de conteúdo.
-- Marcos Gabriel e Gil Nascimento — Página sobre.
+- Marcos Gabriel e Jil Nascimento — Página sobre.
 
 ## Tecnologias utilizadas
 
